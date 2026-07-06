@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+esg_panel_data.csv
+predictions.csv
+.vscode/
