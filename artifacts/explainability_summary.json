@@ -1,0 +1,7 @@
+{
+  "test_quarters": 3,
+  "permutation_repeats": 30,
+  "esg_importance_mean": -3.2538321964409776e-05,
+  "esg_importance_rank": 1,
+  "warning": "Permutation importance is predictive attribution, not causal ESG impact."
+}

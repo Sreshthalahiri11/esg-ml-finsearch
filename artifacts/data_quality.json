@@ -1,0 +1,23 @@
+{
+  "observations": 360,
+  "stocks": 30,
+  "quarters": 12,
+  "start": "2023-09-30T00:00:00+05:30",
+  "end": "2026-06-30T00:00:00+05:30",
+  "duplicate_stock_quarters": 0,
+  "esg_coverage": 1.0,
+  "missing_pct": {
+    "ticker": 0.0,
+    "quarter": 0.0,
+    "fwd_return": 0.0,
+    "totalEsg": 0.0,
+    "eps_trailing": 3.33,
+    "profitMargins": 0.0,
+    "returnOnEquity": 3.33,
+    "debtToEquity": 3.33,
+    "revenueGrowth": 6.67,
+    "bookValuePerShare": 3.33,
+    "beta": 0.0
+  },
+  "return_outliers_abs_gt_50pct": 1
+}

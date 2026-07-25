@@ -1,0 +1,19 @@
+{
+  "scenarios": 32,
+  "positive_cagr_scenarios_model2": 7,
+  "model2_scenarios": 16,
+  "best_model2_scenario": {
+    "model": "model2",
+    "top_n": 10,
+    "cost_bps": 0,
+    "mean_turnover": 0.3333333333333333,
+    "total_return": 0.026065837954294624,
+    "cagr": 0.034904569392886,
+    "annual_volatility": 0.07248653359357886,
+    "sharpe": 0.4995210086048525,
+    "sortino": NaN,
+    "max_drawdown": -0.031009409297069634,
+    "hit_rate": 0.6666666666666666,
+    "var_95_historical": -0.026048408274586637
+  }
+}

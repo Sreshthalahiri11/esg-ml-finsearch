@@ -1,5 +1,7 @@
 __pycache__/
 *.pyc
+.vendor/
 esg_panel_data.csv
 predictions.csv
+backtest_results.csv
 .vscode/

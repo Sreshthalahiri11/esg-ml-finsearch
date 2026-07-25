@@ -1,0 +1,22 @@
+{
+  "esg_model": {
+    "total_return": 0.02500693619838601,
+    "cagr": 0.033480783259714375,
+    "annual_volatility": 0.07359264276614601,
+    "sharpe": 0.47389537495511636,
+    "sortino": null,
+    "max_drawdown": -0.032009409297069635,
+    "hit_rate": 0.6666666666666666,
+    "var_95_historical": -0.026948408274586638
+  },
+  "benchmark": {
+    "total_return": -0.02502871662610029,
+    "cagr": -0.03323163157142084,
+    "annual_volatility": 0.17510209708086236,
+    "sharpe": -0.13182674842575265,
+    "sortino": null,
+    "max_drawdown": -0.10401206959151499,
+    "hit_rate": 0.6666666666666666,
+    "var_95_historical": -0.09134148482094545
+  }
+}
